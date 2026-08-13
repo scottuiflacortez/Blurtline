@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Privacy Policy for Blurtline, an offline local party word game.">
+<title>Blurtline — Privacy Policy</title>
+
+<style>
+:root{
+  --ink:#182025;
+  --paper:#fffdf6;
+  --cream:#f3eddd;
+  --orange:#ff6b35;
+  --blue:#2978a0;
+  --yellow:#ffd166;
+  --green:#4d9d78;
+  --line:#d8d0bf;
+  --muted:#687076;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:#d9d3c6;
+  color:var(--ink);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.65;
+}
+.wrap{
+  width:min(1080px,96%);
+  margin:28px auto;
+  background:var(--paper);
+  box-shadow:0 25px 70px rgba(31,28,22,.18);
+}
+
+/* HEADER */
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 28px;
+  border-bottom:4px solid var(--ink);
+}
+.brand{
+  font:900 25px Arial,sans-serif;
+  letter-spacing:-1px;
+}
+.policy-label{
+  padding:7px 12px;
+  background:var(--ink);
+  color:#fff;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1.5px;
+}
+
+/* PARTY BOARD */
+.party-board{
+  display:grid;
+  grid-template-columns:1fr 1.15fr 1fr;
+  min-height:410px;
+  border-bottom:4px solid var(--ink);
+}
+.team{
+  padding:35px 25px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  text-align:center;
+}
+.team-a{background:var(--blue);color:#fff}
+.team-b{background:var(--orange);color:#fff}
+
+.team small{
+  font-weight:bold;
+  letter-spacing:2px;
+  opacity:.8;
+}
+.team strong{
+  display:block;
+  margin:10px 0;
+  font-size:70px;
+  line-height:1;
+}
+.team span{font-size:12px}
+
+.center{
+  padding:30px 24px;
+  background:var(--cream);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+}
+.timer{
+  width:78px;
+  height:78px;
+  display:grid;
+  place-items:center;
+  border:7px solid var(--ink);
+  border-radius:50%;
+  font-weight:900;
+  font-size:22px;
+  background:var(--yellow);
+}
+.word-card{
+  width:100%;
+  margin:22px 0;
+  padding:45px 15px;
+  background:#fff;
+  border:4px solid var(--ink);
+  box-shadow:9px 9px 0 var(--ink);
+  text-align:center;
+  transform:rotate(-1deg);
+}
+.word-card small{
+  display:block;
+  color:var(--muted);
+  letter-spacing:2px;
+  font-weight:bold;
+}
+.word-card b{
+  display:block;
+  margin:8px 0;
+  font-size:38px;
+}
+.gesture{
+  display:flex;
+  width:100%;
+  justify-content:space-between;
+  color:#64686b;
+  font-size:11px;
+  font-weight:bold;
+}
+
+/* INTRO */
+.intro{
+  padding:50px 7%;
+  border-bottom:1px solid var(--line);
+}
+.intro-grid{
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:50px;
+  align-items:start;
+}
+.intro h1{
+  margin:0;
+  font:900 clamp(48px,8vw,82px)/.9 Georgia,serif;
+}
+.intro h1 span{color:var(--orange)}
+.lead{
+  margin:0;
+  font-size:18px;
+  color:#50575c;
+}
+.promise{
+  margin-top:20px;
+  padding:15px 18px;
+  border:2px dashed var(--blue);
+  background:#f4fafc;
+  font-weight:bold;
+}
+
+/* PRIVACY MAGAZINE */
+.policy{
+  padding:45px 7% 55px;
+}
+.policy-head{
+  display:flex;
+  justify-content:space-between;
+  gap:25px;
+  align-items:end;
+  margin-bottom:35px;
+  padding-bottom:17px;
+  border-bottom:5px solid var(--ink);
+}
+.policy-head h2{
+  margin:0;
+  font:900 34px Georgia,serif;
+}
+.policy-head span{
+  color:var(--muted);
+  font-size:12px;
+}
+
+.columns{
+  column-count:2;
+  column-gap:54px;
+  column-rule:1px solid var(--line);
+}
+.block{
+  break-inside:avoid;
+  margin:0 0 30px;
+}
+.block h3{
+  margin:0 0 8px;
+  padding-top:7px;
+  border-top:3px solid var(--ink);
+  font:800 19px Arial,sans-serif;
+}
+.block p{
+  margin:7px 0;
+  color:#5d6367;
+}
+.block ul{
+  margin:9px 0;
+  padding-left:19px;
+  color:#5d6367;
+}
+
+/* CALLOUTS */
+.callout{
+  break-inside:avoid;
+  margin:5px 0 30px;
+  padding:22px;
+  background:var(--yellow);
+  border:3px solid var(--ink);
+  box-shadow:6px 6px 0 var(--ink);
+}
+.callout strong{
+  display:block;
+  margin-bottom:6px;
+  font-size:18px;
+}
+.callout p{margin:0}
+
+.language-strip{
+  break-inside:avoid;
+  margin:5px 0 30px;
+  padding:20px;
+  color:#fff;
+  background:var(--blue);
+}
+.language-strip strong{
+  display:block;
+  margin-bottom:7px;
+}
+
+/* CONTACT */
+.contact-area{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  border-top:4px solid var(--ink);
+}
+.contact-copy{
+  padding:35px 7%;
+  background:var(--orange);
+  color:#fff;
+}
+.contact-copy h2{
+  margin:0 0 8px;
+  font:800 30px Georgia,serif;
+}
+.contact-copy a{
+  display:inline-block;
+  margin-top:10px;
+  color:#fff;
+  font-weight:bold;
+  text-decoration:none;
+  border-bottom:2px solid #fff;
+}
+.final-note{
+  padding:35px 7%;
+  background:var(--ink);
+  color:#fff;
+}
+.final-note strong{
+  font:700 25px Georgia,serif;
+}
+.final-note p{color:#c5c9cb}
+
+footer{
+  padding:17px 28px;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  background:#0d1215;
+  color:#91999d;
+  font-size:11px;
+}
+
+@media(max-width:760px){
+  .party-board{grid-template-columns:1fr}
+  .team{padding:22px}
+  .team strong{font-size:45px}
+  .intro-grid{grid-template-columns:1fr}
+  .columns{column-count:1}
+  .contact-area{grid-template-columns:1fr}
+}
+@media(max-width:500px){
+  header,footer{flex-direction:column;align-items:flex-start}
+  .intro,.policy{padding-left:22px;padding-right:22px}
+}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header>
+  <div class="brand">BLURTLINE!</div>
+  <div class="policy-label">PRIVACY POLICY</div>
+</header>
+
+<!-- PARTY GAME VISUAL -->
+<section class="party-board">
+
+  <div class="team team-a">
+    <small>TEAM BLUE</small>
+    <strong>08</strong>
+    <span>ROUND SCORE</span>
+  </div>
+
+  <div class="center">
+    <div class="timer">0:34</div>
+
+    <div class="word-card">
+      <small>DESCRIBE THIS</small>
+      <b>VOLCANO</b>
+      <small>DON'T SAY THE WORD</small>
+    </div>
+
+    <div class="gesture">
+      <span>← SKIP</span>
+      <span>GOT IT →</span>
+    </div>
+  </div>
+
+  <div class="team team-b">
+    <small>TEAM ORANGE</small>
+    <strong>11</strong>
+    <span>ROUND SCORE</span>
+  </div>
+
+</section>
+
+<section class="intro">
+
+  <div class="intro-grid">
+
+    <div>
+      <h1>Say<br>almost<br><span>anything.</span></h1>
+    </div>
+
+    <div>
+      <p class="lead">
+        Blurtline is a local party word game built for friends sharing
+        one device. Describe the word, listen for the right guess,
+        swipe the card, and keep moving before the countdown ends.
+      </p>
+
+      <div class="promise">
+        Your party stays in the room. Blurtline does not require
+        an account, internet connection, or advertising profile.
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<main class="policy">
+
+  <div class="policy-head">
+    <h2>Privacy, without the guessing game.</h2>
+    <span>Last updated: August 14, 2026</span>
+  </div>
+
+  <div class="columns">
+
+    <section class="block">
+      <h3>1. What This Policy Covers</h3>
+      <p>
+        This Privacy Policy describes how information is handled
+        when you use Blurtline.
+      </p>
+      <p>
+        Blurtline is designed as an offline, pass-the-phone party game
+        where teams describe and guess words during timed rounds.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>2. No Account Required</h3>
+      <p>
+        You do not need to create a developer-operated account,
+        profile, username, or password to play Blurtline.
+      </p>
+      <p>
+        Core gameplay is available without signing in.
+      </p>
+    </section>
+
+    <div class="callout">
+      <strong>The short version</strong>
+      <p>
+        Blurtline is designed to keep its game state and settings
+        on the device rather than building an online profile about you.
+      </p>
+    </div>
+
+    <section class="block">
+      <h3>3. Personal Information</h3>
+      <p>
+        Blurtline does not require you to provide your name,
+        email address, phone number, payment information,
+        precise location, contacts, or personal documents
+        for normal gameplay.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>4. Team Setup</h3>
+      <p>
+        Players may create teams or configure a local match.
+        Team information is used to organize turns,
+        display scores, and determine the winner.
+      </p>
+      <p>
+        If players choose custom team labels, those labels
+        are treated as local game content.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>5. Word Cards</h3>
+      <p>
+        Blurtline includes a built-in word bank used to create
+        the cards shown during rounds.
+      </p>
+      <p>
+        Word selection may depend on the chosen category,
+        difficulty, language, or other game settings.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>6. Swipes and Game Controls</h3>
+      <p>
+        Blurtline processes touch gestures to operate the game.
+        A swipe may mark a word as guessed correctly or skipped,
+        depending on the direction and current game state.
+      </p>
+      <p>
+        These gestures are gameplay controls and are not used
+        to identify the player.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>7. Round Timer</h3>
+      <p>
+        The game processes countdown information locally
+        to determine when a round begins and ends.
+      </p>
+      <p>
+        Players may be able to choose the duration of a round
+        before starting a match.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>8. Scores</h3>
+      <p>
+        Correct guesses may add points to the active team.
+        Skips may have no effect or may apply a configured penalty.
+      </p>
+      <p>
+        Blurtline calculates scores locally and uses them
+        to determine standings and match results.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>9. Match Configuration</h3>
+      <p>
+        Blurtline may store or process settings such as:
+      </p>
+      <ul>
+        <li>Number of teams</li>
+        <li>Round duration</li>
+        <li>Winning score</li>
+        <li>Skip penalty preference</li>
+        <li>Difficulty</li>
+        <li>Word category</li>
+        <li>Language</li>
+      </ul>
+      <p>
+        These settings exist to configure the local game.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>10. Turn Management</h3>
+      <p>
+        During a match, Blurtline may keep track of which team
+        is currently playing, completed rounds, team scores,
+        and which team should receive the next turn.
+      </p>
+    </section>
+
+    <div class="language-strip">
+      <strong>Multiple Languages</strong>
+      Blurtline may provide built-in word content in multiple languages.
+      Choosing a language is a local game preference and does not require
+      sending language information to a developer-operated account.
+    </div>
+
+    <section class="block">
+      <h3>11. Local Storage</h3>
+      <p>
+        Blurtline may store limited information on your device
+        so that supported preferences remain available.
+      </p>
+      <ul>
+        <li>Game settings</li>
+        <li>Selected language</li>
+        <li>Difficulty preference</li>
+        <li>Category preference</li>
+        <li>Round configuration</li>
+        <li>Supported local match state</li>
+      </ul>
+    </section>
+
+    <section class="block">
+      <h3>12. Offline Operation</h3>
+      <p>
+        Blurtline is designed to run without an internet connection.
+      </p>
+      <p>
+        Word selection, timers, swipes, scoring, team turns,
+        match progression, and built-in game content
+        are handled on the device.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>13. Microphone</h3>
+      <p>
+        Blurtline's core description-and-guess gameplay does not
+        require the app to record or analyze the conversation
+        happening between players.
+      </p>
+      <p>
+        Players hear and judge guesses themselves as part
+        of the in-person party game.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>14. Device Permissions</h3>
+      <p>
+        Core gameplay does not require access to your contacts,
+        camera, precise location, messages, call history,
+        photos, or personal documents.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>15. Advertising</h3>
+      <p>
+        Blurtline is designed as an ad-free game.
+        Core gameplay does not require an advertising identifier.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>16. Tracking</h3>
+      <p>
+        Blurtline does not use team scores, guessed words,
+        skipped cards, selected categories, difficulty settings,
+        or match results to create cross-app advertising profiles.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>17. Third-Party Sharing</h3>
+      <p>
+        Blurtline does not sell or rent locally stored game settings,
+        team information, scores, or match information
+        to advertisers or data brokers.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>18. Children's Privacy</h3>
+      <p>
+        Blurtline does not require personal information
+        to be submitted to the developer in order to play
+        its core local party-game modes.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>19. Data Removal</h3>
+      <p>
+        Information stored locally by Blurtline can generally
+        be removed by clearing the application's storage
+        or uninstalling the application.
+      </p>
+      <p>
+        This may also remove saved preferences and supported
+        local game state.
+      </p>
+    </section>
+
+    <section class="block">
+      <h3>20. Policy Updates</h3>
+      <p>
+        This Privacy Policy may be revised if a future version
+        of Blurtline changes its features or the way
+        information is handled.
+      </p>
+      <p>
+        The current version will be identified by the
+        "Last updated" date shown on this page.
+      </p>
+    </section>
+
+  </div>
+
+</main>
+
+<section class="contact-area">
+
+  <div class="contact-copy">
+    <h2>Questions?</h2>
+    <p>
+      For questions concerning Blurtline or this Privacy Policy,
+      contact:
+    </p>
+
+    <a href="mailto:scottuiflacortez@gmail.com">
+      scottuiflacortez@gmail.com
+    </a>
+  </div>
+
+  <div class="final-note">
+    <strong>The word stays on the card. The party stays in the room.</strong>
+    <p>
+      Blurtline is built around local multiplayer,
+      offline word content, and one shared device.
+    </p>
+  </div>
+
+</section>
+
+<footer>
+  <span>© 2026 Blurtline. All rights reserved.</span>
+  <span>Describe • Guess • Swipe • Score</span>
+</footer>
+
+</div>
+</body>
+</html>
